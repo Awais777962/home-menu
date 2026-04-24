@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu for Home</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdf6e3;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+            background-image: linear-gradient(#e1e1e1 1px, transparent 1px);
+            background-size: 100% 2.5rem;
+            position: relative;
+        }
+        /* The Red Margin Line */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 60px;
+            bottom: 0;
+            width: 1px;
+            background-color: rgba(255, 0, 0, 0.3);
+        }
+        h2 {
+            margin-bottom: 10px;
+            text-decoration: underline;
+            font-family: 'Times New Roman', serif;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            height: 40px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background-color: transparent;
+            font-weight: bold;
+        }
+        input {
+            width: 90%;
+            border: none;
+            background: transparent;
+            text-align: center;
+            font-family: inherit;
+            outline: none;
+        }
+        .footer-lines {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            border-top: 2px solid #333;
+            padding-top: 10px;
+        }
+        .sig {
+            width: 100px;
+            border-top: 1px solid #ccc;
+            font-size: 12px;
+            color: #888;
+        }
+        /* Buttons */
+        .btn-group {
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .row-btns {
+            display: flex;
+            gap: 10px;
+        }
+        button {
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+        .print-btn { background-color: #1a1c2c; color: white; }
+        .clear-btn { background-color: #ffe5e5; color: #d9534f; border: 1px solid #fabebc; }
+        .whatsapp-btn { background-color: #25d366; color: white; width: 100%; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Menu for Home</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>دن</th>
+                <th>صبح</th>
+                <th>دوپہر</th>
+                <th>شام</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>پیر</td><td><input type="text" value="لوبیا / چ"></td><td><input type="text" value="لوبیا"></td><td><input type="text" value="لوبیا"></td></tr>
+            <tr><td>منگل</td><td><input type="text" placeholder="ناشتہ..."></td><td><input type="text" value="سزره انڈ"></td><td><input type="text" value="چاول +"></td></tr>
+            <tr><td>بدھ</td><td><input type="text" placeholder="ناشتہ..."></td><td><input type="text" value="دال"></td><td><input type="text" value="سبز دال"></td></tr>
+            <tr><td>جمعرات</td><td><input type="text" placeholder="ناشتہ..."></td><td><input type="text" value="آملیٹ م"></td><td><input type="text" value="توس"></td></tr>
+            <tr><td>جمعہ</td><td><input type="text" placeholder="ناشتہ..."></td><td><input type="text" value="لوبیا"></td><td><input type="text" value="سبز لوبی"></td></tr>
+            <tr><td>ہفتہ</td><td><input type="text" placeholder="ناشتہ..."></td><td><input type="text" value="مکرونی" style="background: #e8f0fe;"></td><td><input type="text" value="چاول ر"></td></tr>
+            <tr><td>اتوار</td><td><input type="text" placeholder="ناشتہ..."></td><td><input type="text" value="مرغی دا"></td><td><input type="text" value="دال"></td></tr>
+        </tbody>
+    </table>
+
+    <div class="footer-lines">
+        <div class="sig">Amir</div>
+        <div class="sig">Salma</div>
+    </div>
+
+    <div class="btn-group">
+        <div class="row-btns">
+            <button class="clear-btn">🗑️ صاف کریں</button>
+            <button class="print-btn" onclick="window.print()">🖨️ پرنٹ کریں</button>
+        </div>
+        <button class="whatsapp-btn">📲 واٹس ایپ پر بھیجیں</button>
+    </div>
+</div>
+
+</body>
+</html>
